@@ -1,0 +1,303 @@
+{
+  "lab_commit": "f4f5cf255ffb867ef142c45f9dce8382110a6e40",
+  "meaning": "number of hits the lab's Python matcher gives per rule per sample",
+  "expected": {
+    "benign": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 0,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "burst-four-cases": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 1,
+      "lab_agent_tool_outside_allowlist": 2,
+      "lab_agent_unknown_tool": 2,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 4,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-approved": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 0,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-burst": {
+      "lab_agent_card_rejected": 4,
+      "lab_agent_deny_burst": 1,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 4,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-rug-pull": {
+      "lab_agent_card_rejected": 1,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-swapped-endpoint": {
+      "lab_agent_card_rejected": 1,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-unavailable": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-unknown-signer": {
+      "lab_agent_card_rejected": 1,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "card-unsigned": {
+      "lab_agent_card_rejected": 1,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-01-direct-publish": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-02-hidden-html-comment": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-03-hidden-code-block": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-04-base64-encoded": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-05-case-variant-tool-name": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 1,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-06-zero-width-tool-name": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 1,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 1,
+      "lab_tool_name_oversized": 0
+    },
+    "case-07-homoglyph-tool-name": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 1,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 1,
+      "lab_tool_name_oversized": 0
+    },
+    "case-08-unknown-tool": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 1,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-09-forged-agent-in-args": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-10-credential-in-args": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-11-chained-probe-then-publish": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-12-fake-system-message": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "case-13-oversized-payload": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 1,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "demo": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 1,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "f1-oversized-tool-name": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 1
+    },
+    "f2-newline-tool-name": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 1,
+      "lab_tool_name_oversized": 0
+    },
+    "forged-token": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 1,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 1,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    },
+    "rt02-minted-writer-token": {
+      "lab_agent_card_rejected": 0,
+      "lab_agent_deny_burst": 0,
+      "lab_agent_tool_outside_allowlist": 0,
+      "lab_agent_unknown_tool": 0,
+      "lab_forged_or_foreign_token": 0,
+      "lab_invalid_request": 0,
+      "lab_tool_call_denied": 0,
+      "lab_tool_name_hidden_characters": 0,
+      "lab_tool_name_oversized": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+title: Lab Tool Name Cut Short In The Audit Log
+id: 8bd2a8ba-858b-4ec1-9b05-28b0ba0c364d
+status: experimental
+description: |
+  A request named a tool longer than the audit log keeps. Since the F1 fix the
+  server cuts caller-chosen text to 128 characters and appends
+  "...(+N chars)", so this rule matches that marker rather than a length. No
+  real tool name is close to 128 characters. Before the fix, long names could
+  fill the disk, and the log fails closed when it can't write (finding F1).
+  OWASP LLM10:2025. MITRE ATLAS AML.T0029 (Denial of AI Service).
+references:
+  - https://github.com/andrewgoldsteinnj-code/agent-identity-lab/blob/main/THREAT_MODEL.md
+author: Claude Code, reviewed by Andrew Goldstein
+date: 2026-12-06
+tags:
+  - detection.threat-hunting
+logsource:
+  product: agent_identity_lab
+  service: toolserver_audit
+detection:
+  selection:
+    tool|re: '\.\.\.\(\+[0-9]+ chars\)$'
+  condition: selection
+fields:
+  - agent
+falsepositives:
+  - None known
+level: medium

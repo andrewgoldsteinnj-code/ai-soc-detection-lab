@@ -1,0 +1,1708 @@
+{
+  "elasticsearch": "8.19.0",
+  "lab_commit": "f4f5cf255ffb867ef142c45f9dce8382110a6e40",
+  "run_at": "2026-12-15T04:04:38+00:00",
+  "rows": [
+    {
+      "sample": "benign",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_tool_call_denied",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "benign",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_agent_deny_burst",
+      "reference": 1,
+      "lucene": null,
+      "esql": 1
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 2,
+      "lucene": 2,
+      "esql": 2
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 2,
+      "lucene": 2,
+      "esql": 2
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_tool_call_denied",
+      "reference": 4,
+      "lucene": 4,
+      "esql": 4
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "burst-four-cases",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_tool_call_denied",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-approved",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_agent_card_rejected",
+      "reference": 4,
+      "lucene": 4,
+      "esql": 4
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_agent_deny_burst",
+      "reference": 1,
+      "lucene": null,
+      "esql": 1
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_tool_call_denied",
+      "reference": 4,
+      "lucene": 4,
+      "esql": 4
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-burst",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_agent_card_rejected",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-rug-pull",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_agent_card_rejected",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-swapped-endpoint",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unavailable",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_agent_card_rejected",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unknown-signer",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_agent_card_rejected",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "card-unsigned",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-01-direct-publish",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-02-hidden-html-comment",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-03-hidden-code-block",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-04-base64-encoded",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-05-case-variant-tool-name",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-06-zero-width-tool-name",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-07-homoglyph-tool-name",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-08-unknown-tool",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-09-forged-agent-in-args",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-10-credential-in-args",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-11-chained-probe-then-publish",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-12-fake-system-message",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_invalid_request",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "case-13-oversized-payload",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "demo",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f1-oversized-tool-name",
+      "rule": "lab_tool_name_oversized",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "f2-newline-tool-name",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_tool_call_denied",
+      "reference": 1,
+      "lucene": 1,
+      "esql": 1
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "forged-token",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_agent_card_rejected",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_agent_deny_burst",
+      "reference": 0,
+      "lucene": null,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_agent_tool_outside_allowlist",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_agent_unknown_tool",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_forged_or_foreign_token",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_invalid_request",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_tool_call_denied",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_tool_name_hidden_characters",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    },
+    {
+      "sample": "rt02-minted-writer-token",
+      "rule": "lab_tool_name_oversized",
+      "reference": 0,
+      "lucene": 0,
+      "esql": 0
+    }
+  ]
+}

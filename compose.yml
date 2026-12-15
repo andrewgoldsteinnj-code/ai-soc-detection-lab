@@ -1,0 +1,12 @@
+# One Elasticsearch node for the detection lab. Localhost only, no security plugin (lab data only).
+# Image: the Docker Hub official image, pinned by digest (Elasticsearch 8.19.0).
+services:
+  elasticsearch:
+    image: elasticsearch:8.19.0@sha256:8eb0ee819c020d1275e7f7b82aefdea5d50014c8986bb5be64d80232b58119a5
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+    ports:
+      - "127.0.0.1:9200:9200"
+    mem_limit: 1500m

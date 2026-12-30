@@ -6,3 +6,4 @@
 - Larger benign volume, to measure false alarms.
 - New rules for gaps found in the red team report: refused MCP requests that leave no audit line, and the unauthenticated flood.
 - Kibana dashboards over the same index.
+- Cut the review wording from the `author:` line of the nine rules. They are copies from agent-identity-lab, so change it there, recopy, and update SOURCES.md.

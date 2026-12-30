@@ -52,6 +52,12 @@ def test_no_em_dashes():
         assert chr(0x2014) not in path.read_text(encoding="utf-8"), path
 
 
+def test_readme_credit_line_makes_no_review_claim():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "Built with Claude Code." in text
+    assert "reviewed by Andrew" not in text
+
+
 def _es_up():
     try:
         es.call("GET", "/")

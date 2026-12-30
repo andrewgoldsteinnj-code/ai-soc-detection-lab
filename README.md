@@ -25,4 +25,4 @@ python -m pytest -q
 - Security is off in this Elasticsearch, since it is localhost and lab data only. Do not reuse the compose file anywhere else.
 - OWASP IDs are copied from the rule text and not checked against the OWASP site.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.

@@ -9,7 +9,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - Plain writing: no em dashes, no filler. `tests/test_lab.py` checks the em dash rule.
 - `rules/`, `samples/` and `queries/` are copies from agent-identity-lab (see SOURCES.md). Do not edit them by hand. Change them in the lab, recopy, and rerun `scripts/make_expected.py` and `python -m soc.run`.
 - Framework IDs (ATLAS, ATT&CK, OWASP) are checked against the source before they go in. If not checked, say so in the file.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Ask before adding any dependency, license agreement or anything that costs money. Splunk needs a license click-through, so it is not used without Andrew's OK.
 - Small and done beats big. New ideas go in NEXT.md.
 
